@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Esto asegura que el cuerpo ocupe toda la pantalla */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
